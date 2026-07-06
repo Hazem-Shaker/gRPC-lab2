@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FleetPulse.ApiGateway/FleetPulse.ApiGateway.csproj" Id="82c6afd4-c781-45e6-b977-80a6f853a846" />
+  <Project Path="FleetPulse.Client.Advanced/FleetPulse.Client.Advanced.csproj" />
+  <Project Path="FleetPulse.OrderService.Advanced/FleetPulse.OrderService.Advanced.csproj" />
+  <Project Path="Vehicle.Client.Advanced/Vehicle.Client.Advanced.csproj" />
+</Solution>

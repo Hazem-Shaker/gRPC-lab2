@@ -1,0 +1,6 @@
+@FleetPulse.ApiGateway_HostAddress = http://localhost:5074
+
+GET {{FleetPulse.ApiGateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
